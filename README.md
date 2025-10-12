@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy @bywarmx 🔥
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=FF6B35&background=69696900&random=false&width=435&lines=Full+Stack+Developer;Open+Source+Enthusiast;Problem+Solver;Code+Artisan)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=FF6B35&background=69696900&random=false&width=435&lines=Developer+Aficionado;Apasionado+por+la+Tecnología;Creando+Cositas+Geniales;Aprendiendo+al+Go)](https://git.io/typing-svg)
 
 ## 🚀 Sobre Mí
 
